@@ -1,5 +1,5 @@
 *** Sorry, but since this plugin is intended for danish YouSee customers only, this wiki is in danish ***
-*** If you are not danish, and need instructions, the contact the author in english ***
+*** If you are not danish, and need instructions, the [contact the author](http://forums.plex.tv/profile/dane22) in english ***
 
 
 # Velkommen til dvr-yousee.bundle wiki! 
