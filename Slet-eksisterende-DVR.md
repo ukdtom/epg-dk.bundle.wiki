@@ -11,6 +11,10 @@ Derefter vælger du DVR
 
 ![DVR](https://github.com/ukdtom/dvr-yousee.bundle/blob/master/Wiki/1-Old-2-settings-DVR.png)
 
+Og derefter slette den
+
+![DVR Slet](https://github.com/ukdtom/dvr-yousee.bundle/blob/master/Wiki/1-Old-3-settings-DVR-delete.png)
+
 
 
 
