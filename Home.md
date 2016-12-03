@@ -5,7 +5,7 @@
 # Velkommen til dvr-yousee.bundle wiki! 
 
 For at benytte dvr-yousee.bundle, skal du igennem følgende:
-* Slet eksisterende DVR
+* [Slet eksisterende DVR](https://github.com/ukdtom/dvr-yousee.bundle/wiki/Slet-eksisterende-DVR)
 
 
 
