@@ -7,6 +7,9 @@ Du skal starte med i PMS (Plex Media Server) at vælge Instillinger (Settings), 
 
 ![Channels](https://github.com/ukdtom/dvr-yousee.bundle/blob/master/Wiki/1-First.png)
 
+Derefter vælger du DVR
+
+![DVR](https://github.com/ukdtom/dvr-yousee.bundle/blob/master/Wiki/1-Old-2-settings-DVR.png)
 
 
 
