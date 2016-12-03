@@ -1,6 +1,6 @@
 This plugin was made by:
 
-dane22, a Plex community member (Back end)
+[dane22, a Plex community member](http://forums.plex.tv/profile/dane22)
 
 To contact the developers, you can do the following:
 
