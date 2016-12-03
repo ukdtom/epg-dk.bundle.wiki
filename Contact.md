@@ -1,0 +1,11 @@
+This plugin was made by:
+
+dane22, a Plex community member (Back end)
+
+To contact the developers, you can do the following:
+
+Post a message in the plugin thread found here:
+
+YouSee.bundle Thread [PREFERRED]  ---- TODO ----
+
+Or you can send us a personal message via the forum board following the links on our names, but do note, that for general support, no PM's please!
