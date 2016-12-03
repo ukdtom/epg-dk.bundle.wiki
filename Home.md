@@ -4,6 +4,8 @@
 
 # Velkommen til dvr-yousee.bundle wiki! 
 
+Bemærk, at alle billeder er lavet med Web klienten sat til engelsk sprog, men håber det stadigvæk er til at finde ud af
+
 For at benytte dvr-yousee.bundle, skal du igennem følgende:
 * [Slet eksisterende DVR](https://github.com/ukdtom/dvr-yousee.bundle/wiki/Slet-eksisterende-DVR)
 
