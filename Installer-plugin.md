@@ -8,3 +8,6 @@ Nu skal du så installere dette plugin, og dette kan gøres på følgende måde:
    * Find din [PlugIn Folder](https://support.plex.tv/hc/en-us/articles/202915258-Where-is-the-Plex-Media-Server-data-directory-located-)
    * Kopier det bibliotek du udpakkede til plugin folderen, i et bibliotek der hedder "dvr-yousee.bundle"
 
+
+
+[Tilbage](https://github.com/ukdtom/dvr-yousee.bundle/wiki)
