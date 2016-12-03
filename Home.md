@@ -1,4 +1,8 @@
-Velkommen til dvr-yousee.bundle wiki! (Dansk)
+*** Sorry, but since this plugin is intended for danish YouSee customers only, this wiki is in danish ***
+*** If you are not danish, and need instructions, the contact the author in english ***
+
+
+# Velkommen til dvr-yousee.bundle wiki! 
 
 For at benytte dvr-yousee.bundle, skal du igennem følgende:
 
