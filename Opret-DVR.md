@@ -2,7 +2,7 @@ Du skal nu oprette din DVR igen
 
 Start med at gå til indstillinger
 
-![Settings](github.com/ukdtom/epg-dk.bundle/blob/master/Wiki/1-Old-1-settings.png)
+![Settings](https://github.com/ukdtom/epg-dk.bundle/blob/master/Wiki/1-Old-1-settings.png)
 
 
 
