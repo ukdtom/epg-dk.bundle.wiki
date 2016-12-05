@@ -13,7 +13,7 @@ Når du har gjort dette, vil følgende billede dukke op
 
 Indstillingerne er som følger:
 
-1. Fuld sti og navn på den xmltv fil som du vil lave. I ovenstående vises min sti på en QNAP NAS, men kunne også være `c:\xmltv\yousee.xml` eller lignende. Bemærk dog, at det er **MEGET** vigtigt, at den bruger som den server kører som, har fulde rettigheder til dette bibliotek. (Hvis du kører PMS som en Windows service, eller benytter Linux)
+1. Fuld sti og navn på den xmltv fil som du vil lave. I ovenstående vises min sti på en QNAP NAS, men kunne også være `c:\xmltv\yousee.xml` eller lignende. Bemærk dog, at det er **MEGET** vigtigt, at den bruger som PMS serveren kører som, har fulde rettigheder til dette bibliotek. (Hvis du kører PMS som en Windows service, eller benytter Linux)
 2. Hvor mange dage frem at TV Guiden skal hentes. Maksimalt muligt fra YouSee er 7 dage
 3. Om dette plugin automatisk skal hente opdateringer ned
 4. Tidspunktet dette skal gøres på
