@@ -10,6 +10,9 @@ For at benytte epg-dk.bundle, skal du igennem følgende:
 * [Slet eksisterende DVR](https://github.com/ukdtom/epg-dk.bundle/wiki/Slet-eksisterende-DVR)
 * [Installer plugin](https://github.com/ukdtom/epg-dk.bundle/wiki/Installer-plugin
 )
+* [Kendte problemer](https://github.com/ukdtom/epg-dk.bundle/wiki/Kendte-problemer)
+* [Kontakt mig](https://github.com/ukdtom/epg-dk.bundle/wiki/Contact)
+
 
 
 
