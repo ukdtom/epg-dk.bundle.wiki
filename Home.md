@@ -2,13 +2,13 @@
 *** If you are not danish, and need instructions, then [contact the author](http://forums.plex.tv/profile/dane22) in english ***
 
 
-# Velkommen til dvr-yousee.bundle wiki! 
+# Velkommen til epg-dk.bundle wiki! 
 
 Bemærk, at alle billeder er lavet med Web klienten sat til engelsk sprog, men håber det stadigvæk er til at finde ud af
 
-For at benytte dvr-yousee.bundle, skal du igennem følgende:
-* [Slet eksisterende DVR](https://github.com/ukdtom/dvr-yousee.bundle/wiki/Slet-eksisterende-DVR)
-* [Installer plugin](https://github.com/ukdtom/dvr-yousee.bundle/wiki/Installer-plugin
+For at benytte epg-dk.bundle, skal du igennem følgende:
+* [Slet eksisterende DVR](https://github.com/ukdtom/epg-dk.bundle/wiki/Slet-eksisterende-DVR)
+* [Installer plugin](https://github.com/ukdtom/epg-dk.bundle/wiki/Installer-plugin
 )
 
 
