@@ -10,4 +10,5 @@ Nu skal du så installere dette plugin, og dette kan gøres på følgende måde:
    * Genstart derefter Plex Media Server programmet
 
 [Næste](https://github.com/ukdtom/epg-dk.bundle/wiki/Indstillinger)
+
 [Tilbage til hoved menu](https://github.com/ukdtom/epg-dk.bundle/wiki)
