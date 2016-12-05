@@ -6,3 +6,9 @@ Er dette ikke sket efter 2 minutter, så genstart din Plex Media Server
 Når den så er dukket op som et prøvebillede med et Dannebrog på, skat du klikke på det lille tandhjul for at komme til indstillingerne
 
 ![Settings](https://github.com/ukdtom/epg-dk.bundle/blob/master/Wiki/2-first-2.select_channel.png)
+
+Når du har gjort dette, vil følgende billede dukke op
+
+![Settings2](https://github.com/ukdtom/epg-dk.bundle/blob/master/Wiki/3-Channel_prefs.png)
+
+
