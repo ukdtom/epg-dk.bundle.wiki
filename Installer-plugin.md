@@ -9,6 +9,5 @@ Nu skal du så installere dette plugin, og dette kan gøres på følgende måde:
    * Kopier det bibliotek du udpakkede til plugin folderen, i et bibliotek der hedder "epg-dk.bundle"
    * Genstart derefter Plex Media Server programmet
 
-
-
-[Tilbage](https://github.com/ukdtom/epg-dk.bundle/wiki)
+[Næste](https://github.com/ukdtom/epg-dk.bundle/wiki/Indstillinger)
+[Tilbage til hoved menu](https://github.com/ukdtom/epg-dk.bundle/wiki)
