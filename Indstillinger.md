@@ -11,4 +11,8 @@ Når du har gjort dette, vil følgende billede dukke op
 
 ![Settings2](https://github.com/ukdtom/epg-dk.bundle/blob/master/Wiki/3-Channel_prefs.png)
 
+Indstillingerne er som følger:
+
+1. Fuld sti og navn på den xmltv fil som du vil lave. I ovenstående vises min sti på en QNAP NAS, men kunne også være `c:\xmltv\yousee.xml` eller lignende. Bemærk dog, at det er **MEGET** vigtigt, at den bruger som den server kører som, har fulde rettigheder til dette bibliotek
+
 
