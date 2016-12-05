@@ -16,9 +16,6 @@ For at benytte epg-dk.bundle, skal du igennem følgende, og i nedenstående ræk
 * [Indstillinger] (https://github.com/ukdtom/epg-dk.bundle/wiki/Indstillinger)
 * [Hent kanal oversigt](https://github.com/ukdtom/epg-dk.bundle/wiki/Hent-kanal-oversigt)
 * [Opret DVR](https://github.com/ukdtom/epg-dk.bundle/wiki/Opret-DVR)
-
-
-
 * [Kendte problemer](https://github.com/ukdtom/epg-dk.bundle/wiki/Kendte-problemer)
 * [Kontakt mig](https://github.com/ukdtom/epg-dk.bundle/wiki/Contact)
 
