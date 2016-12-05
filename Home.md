@@ -20,7 +20,6 @@ For at benytte epg-dk.bundle, skal du igennem følgende, og i nedenstående ræk
 * [Kendte problemer](https://github.com/ukdtom/epg-dk.bundle/wiki/Kendte-problemer)
 * [Kontakt mig](https://github.com/ukdtom/epg-dk.bundle/wiki/Contact)
 
+Happy Plexing
 
-
-
-## Bemærk at guide stadigvæk er under udvikling
+Tommy
