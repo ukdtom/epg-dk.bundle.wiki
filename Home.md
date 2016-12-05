@@ -19,5 +19,5 @@ For at benytte epg-dk.bundle, skal du igennem følgende:
 
 
 
-
+## Bemærk at guide stadigvæk er under udvikling
 
