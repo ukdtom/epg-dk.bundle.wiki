@@ -14,6 +14,7 @@ For at benytte epg-dk.bundle, skal du igennem følgende:
 * [Installer plugin](https://github.com/ukdtom/epg-dk.bundle/wiki/Installer-plugin
 )
 * [Indstillinger] (https://github.com/ukdtom/epg-dk.bundle/wiki/Indstillinger)
+* [Hent kanal oversigt](https://github.com/ukdtom/epg-dk.bundle/wiki/Hent-kanal-oversigt)
 * [Kendte problemer](https://github.com/ukdtom/epg-dk.bundle/wiki/Kendte-problemer)
 * [Kontakt mig](https://github.com/ukdtom/epg-dk.bundle/wiki/Contact)
 
