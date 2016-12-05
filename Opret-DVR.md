@@ -4,6 +4,9 @@ Start med at gå til indstillinger
 
 ![Settings](https://github.com/ukdtom/epg-dk.bundle/blob/master/Wiki/1-Old-1-settings.png)
 
+Derefter skal du vælge DVR, og trykke på "DVR Setup" knappen
+
+![DVR](https://github.com/ukdtom/epg-dk.bundle/blob/master/Wiki/5-1-DVR_setup.png)
 
 
 
