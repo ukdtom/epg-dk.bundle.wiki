@@ -4,7 +4,7 @@
 
 # Velkommen til epg-dk.bundle wiki! 
 
-Denne bundle/channel vil automatisk hente en program guide fra YouSee for de kanaler som du har aktiveret i din DVR opsætning
+Denne bundle/channel er beregnet for danskere, som bruger Plex DVR, og vil automatisk hente en program guide fra YouSee for de kanaler som du har aktiveret i din DVR opsætning
 
 Bemærk, at alle billeder er lavet med Web klienten sat til engelsk sprog, men håber det stadigvæk er til at finde ud af
 
