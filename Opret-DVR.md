@@ -12,9 +12,14 @@ Vælg derefter den ønskede DVR
 
 ![Select-DVR](https://github.com/ukdtom/epg-dk.bundle/blob/master/Wiki/5-2-DVR_setup.png)
 
-Kontroller at de rigtige kanaler er tilstede
+Kontroller at de rigtige kanaler er tilstede, og tryk derefter "Continue"
 
 ![Check-Channels](https://github.com/ukdtom/epg-dk.bundle/blob/master/Wiki/5-3-DVR_setup.png)
+
+Vælg nu XMLTV opsætning
+
+![Select-XMLTV](https://github.com/ukdtom/epg-dk.bundle/blob/master/Wiki/5-4-DVR_setup.png)
+
 
 
 [Tilbage til hoved menu](https://github.com/ukdtom/epg-dk.bundle/wiki)
