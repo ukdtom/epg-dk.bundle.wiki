@@ -12,7 +12,7 @@ Programmet vil derefter hente en kanal oversigt ned, og gemme den i den fil du a
 
 **Bemærk:** Der er endnu ikke hentet program info ned, kun kanal oversigten
 
-
+[Tilbage](https://github.com/ukdtom/epg-dk.bundle/wiki)
 
 
 
