@@ -20,6 +20,10 @@ Vælg nu XMLTV opsætning
 
 ![Select-XMLTV](https://github.com/ukdtom/epg-dk.bundle/blob/master/Wiki/5-4-DVR_setup.png)
 
+Indtast samme sti/fil som du angav under Indstillinger, samt en passende title (YouSee bruger jeg selv)
+
+![DVR-Settings](https://github.com/ukdtom/epg-dk.bundle/blob/master/Wiki/5-5-DVR_setup.png)
+
 
 
 [Tilbage til hoved menu](https://github.com/ukdtom/epg-dk.bundle/wiki)
