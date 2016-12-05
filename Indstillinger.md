@@ -18,6 +18,6 @@ Indstillingerne er som følger:
 3. Om dette plugin automatisk skal hente opdateringer ned
 4. Tidspunktet dette skal gøres på
 
-[Tilbage](https://github.com/ukdtom/epg-dk.bundle/wiki)
+[Tilbage til hoved menu](https://github.com/ukdtom/epg-dk.bundle/wiki)
 
 
