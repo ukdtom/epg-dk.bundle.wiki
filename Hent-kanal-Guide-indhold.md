@@ -19,3 +19,4 @@ Derefter skal du lave en "Refresh Program Guide" under Indstillinger/DVR
 Og såfremt du har aktiveret "Scheduler", vil alt fra nu af automatisk blive opdateret
 
 
+[Tilbage til hoved menu](https://github.com/ukdtom/epg-dk.bundle/wiki)
