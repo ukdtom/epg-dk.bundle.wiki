@@ -8,6 +8,10 @@ Derefter skal du vælge DVR, og trykke på "DVR Setup" knappen
 
 ![DVR](https://github.com/ukdtom/epg-dk.bundle/blob/master/Wiki/5-1-DVR_setup.png)
 
+Vælg derefter den ønskede DVR
+
+![Select-DVR](https://github.com/ukdtom/epg-dk.bundle/blob/master/Wiki/5-2-DVR_setup.png)
+
 
 
 [Tilbage til hoved menu](https://github.com/ukdtom/epg-dk.bundle/wiki)
