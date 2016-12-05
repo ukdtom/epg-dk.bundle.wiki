@@ -10,6 +10,9 @@ Derefter skal du klikke på "Force create XML File"
 
 Programmet vil derefter hente en kanal oversigt ned, og gemme den i den fil du angav i indstillingerne tidligere.
 
+**Bemærk:** Der er endnu ikke hentet program info ned, kun kanal oversigten
+
+
 
 
 
