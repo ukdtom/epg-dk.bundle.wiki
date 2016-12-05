@@ -5,15 +5,15 @@ Såfremt du allerede har en DVR konfigureret i PMS (Plex Media Server), skal du 
 
 Du skal starte med i PMS (Plex Media Server) at vælge Instillinger (Settings), og derefter "channels"
 
-![Channels](https://github.com/ukdtom/dvr-yousee.bundle/blob/master/Wiki/1-First.png)
+![Channels](https://github.com/ukdtom/epg-dk.bundle/blob/master/Wiki/1-First.png)
 
 Derefter vælger du DVR
 
-![DVR](https://github.com/ukdtom/dvr-yousee.bundle/blob/master/Wiki/1-Old-2-settings-DVR.png)
+![DVR](https://github.com/ukdtom/epg-dk.bundle/blob/master/Wiki/1-Old-2-settings-DVR.png)
 
 Og derefter slette den
 
-![DVR Slet](https://github.com/ukdtom/dvr-yousee.bundle/blob/master/Wiki/1-Old-3-settings-DVR-delete.png)
+![DVR Slet](https://github.com/ukdtom/epg-dk.bundle/blob/master/Wiki/1-Old-3-settings-DVR-delete.png)
 
 
 
@@ -27,4 +27,4 @@ Og derefter slette den
 
 
 
-[Tilbage](https://github.com/ukdtom/dvr-yousee.bundle/wiki)
+[Tilbage](https://github.com/ukdtom/epg-dk.bundle/wiki)
