@@ -25,6 +25,6 @@ Og derefter slette den
 
 
 
+[Næste](https://github.com/ukdtom/epg-dk.bundle/wiki/Installer-plugin)
 
-
-[Tilbage](https://github.com/ukdtom/epg-dk.bundle/wiki)
+[Tilbage til hoved menu](https://github.com/ukdtom/epg-dk.bundle/wiki)
