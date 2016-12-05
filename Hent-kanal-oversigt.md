@@ -2,7 +2,14 @@ Du er nu klar til at hente kanaloversigten, så du senere kan vælge hvilke prog
 
 Du skal derfor nu klikke på selve epg-dk billedet, og ikke på det lille tandhjul
 
-![1Run](https://github.com/ukdtom/epg-dk.bundle/blob/master/Wiki/4-Channel_Get_channel_list.png)
+![AccessChannel](https://github.com/ukdtom/epg-dk.bundle/blob/master/Wiki/4-Channel_Get_channel_list.png)
+
+Derefter skal du klikke på "Force create XML File"
+
+![ForceRun](https://github.com/ukdtom/epg-dk.bundle/blob/master/Wiki/4-Channel_Get_channel_list-2.png)
+
+Programmet vil derefter hente en kanal oversigt ned, og gemme den i den fil du angav i indstillingerne tidligere.
+
 
 
 
