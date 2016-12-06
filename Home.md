@@ -1,4 +1,4 @@
-**Sorry, but since this plugin is intended for danish YouSee customers only, this wiki is in danish**
+**Sorry, but since this plugin is intended for danish customers only, this wiki is in danish**
 
 If you are not danish, and need instructions, then [contact the author](https://github.com/ukdtom/epg-dk.bundle/wiki/Contact) in english
 
