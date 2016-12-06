@@ -18,6 +18,7 @@ Indstillingerne er som følger:
 3. Om dette plugin automatisk skal hente opdateringer ned
 4. Tidspunktet dette skal gøres på
 
+[Næste](https://github.com/ukdtom/epg-dk.bundle/wiki/Hent-kanal-oversigt)
 [Tilbage til hoved menu](https://github.com/ukdtom/epg-dk.bundle/wiki)
 
 
