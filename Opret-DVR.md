@@ -29,5 +29,6 @@ Vælg derefter de kanaler du vil benytte, og "map" dem til den rigtige kanal fra
 
 ![DVR-Mapping](https://github.com/ukdtom/epg-dk.bundle/blob/master/Wiki/5-6-DVR_setup.png)
 
+[Næste](https://github.com/ukdtom/epg-dk.bundle/wiki/Hent-kanal-Guide-indhold)
 
 [Tilbage til hoved menu](https://github.com/ukdtom/epg-dk.bundle/wiki)
