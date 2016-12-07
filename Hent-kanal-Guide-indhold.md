@@ -12,7 +12,7 @@ Vælg "Force create XML File"
 
 ![Force-Create](https://github.com/ukdtom/epg-dk.bundle/blob/master/Wiki/4-Channel_Get_channel_list-2.png)
 
-Efter et stykke tid, vil epg-dk have hentet de ønskede program informationer, og dette kan godt tage et stykke tid, afhængig af antallet af kanaler valgt, samt hvor mange dage du henter for.
+Efter et stykke tid, vil epg-dk have hentet de ønskede program informationer, og tiden afhængig af antallet af kanaler valgt, samt hvor mange dage du henter for.
 
 Derefter skal du lave en "Refresh Program Guide" under Indstillinger/DVR
 
