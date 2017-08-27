@@ -12,7 +12,7 @@ Bemærk, at alle billeder er lavet med Web klienten sat til engelsk sprog, men h
 For at benytte epg-dk.bundle, skal du igennem følgende, og i nedenstående rækkefølge:
 * [Slet eksisterende DVR](https://github.com/ukdtom/epg-dk.bundle/wiki/Slet-eksisterende-DVR)
 * [Installer plugin](https://github.com/ukdtom/epg-dk.bundle/wiki/Installer-plugin)
-* [Indstillinger] (https://github.com/ukdtom/epg-dk.bundle/wiki/Indstillinger)
+* [Indstillinger](https://github.com/ukdtom/epg-dk.bundle/wiki/Indstillinger)
 * [Hent kanal oversigt](https://github.com/ukdtom/epg-dk.bundle/wiki/Hent-kanal-oversigt)
 * [Opret DVR](https://github.com/ukdtom/epg-dk.bundle/wiki/Opret-DVR)
 * [Hent kanal information](https://github.com/ukdtom/epg-dk.bundle/wiki/Hent-kanal-Guide-indhold)
