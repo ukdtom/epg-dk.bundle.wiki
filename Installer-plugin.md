@@ -1,7 +1,7 @@
 Nu skal du så installere dette plugin, og dette kan gøres på følgende måde:
 
 * UAS2
-   * Dette plugin er understøttet af "[Unsupported AppStore](http://forums.plex.tv/discussion/288191)", og vi anbefaler at du installerer epg-dk via denne
+   * Dette plugin er understøttet af "[Unsupported AppStore](https://forums.plex.tv/t/206843)", og vi anbefaler at du installerer epg-dk via denne
 * Manuelt
    * Hvis du vil installere dette plugin manuelt, skal du gøre følgende:
      * [Hent dette plugin](https://github.com/ukdtom/epg-dk.bundle/releases/latest) og derefter udpakke det
