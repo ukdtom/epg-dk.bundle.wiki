@@ -25,7 +25,7 @@ Indtast samme sti/fil som du angav under Indstillinger, samt en passende title (
 ![DVR-Settings](https://github.com/ukdtom/epg-dk.bundle/blob/master/Wiki/5-5-DVR_setup.png)
 
 Vælg derefter de kanaler du vil benytte, og "map" dem til den rigtige kanal fra XML-TV filen
-**Hint:** For at gøre dit arbejde nemmere, er her en [kanal oversigt fra d. 2 dec. 2016](https://github.com/ukdtom/epg-dk.bundle/blob/master/YouSee_ChannelList_20180607.txt)
+**Hint:** For at gøre dit arbejde nemmere, er her en [kanal oversigt fra d. 7 juni. 2018](https://github.com/ukdtom/epg-dk.bundle/blob/master/YouSee_ChannelList_20180607.txt)
 
 ![DVR-Mapping](https://github.com/ukdtom/epg-dk.bundle/blob/master/Wiki/5-6-DVR_setup.png)
 
