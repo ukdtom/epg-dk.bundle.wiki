@@ -5,6 +5,11 @@ If you are not danish, and need instructions, then [contact the author](https://
 
 # Velkommen til epg-dk.bundle wiki! 
 
+## **VIGTIG INFO:**
+Idet Plex ikke længere tillader, at man tilgår andet i et plugin end indstillingerne, er der derfor nu tilføjet en setting i indstillingerne, som gør man kan køre programmet...
+
+Wiki billeder mm er **IKKE** opdateret endnu til dette!
+
 Denne bundle/channel er beregnet for danskere, som bruger Plex DVR, og vil automatisk hente en program guide fra YouSee for de kanaler som du har aktiveret i din DVR opsætning
 
 Bemærk, at alle billeder er lavet med Web klienten sat til engelsk sprog, men håber det stadigvæk er til at finde ud af
