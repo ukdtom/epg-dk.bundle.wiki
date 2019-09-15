@@ -2,6 +2,8 @@
 
 If you are not danish, and need instructions, then [contact the author](https://github.com/ukdtom/epg-dk.bundle/wiki/Contact) in english
 
+***
+
 
 # Velkommen til epg-dk.bundle wiki! 
 
